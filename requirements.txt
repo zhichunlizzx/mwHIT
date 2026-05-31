@@ -1,0 +1,9 @@
+tensorflow
+numpy
+pandas
+tqdm
+einops
+scipy
+tensorboard
+ipython
+
